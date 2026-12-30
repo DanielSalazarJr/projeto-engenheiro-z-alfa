@@ -24,15 +24,19 @@ Baixe, jogue até onde conseguir, teste o **God Mode (`F1`)** depois das quests 
 
 ---
 
-### 📸 Imagens da Cidade
+### 📸 Imagens do Jogo (4K)
 
-| Avenida Principal | Área Comercial |
+| Dia na Praça | Neblina na Avenida |
 | :---: | :---: |
-| ![Avenida Principal](docs/capturas/cidade-elementos/depois_avenida.jpg) | ![Área Comercial](docs/capturas/cidade-elementos/depois_comercio.jpg) |
+| ![Dia na Praça](docs/capturas/showcase/dia_praca.jpg) | ![Neblina na Avenida](docs/capturas/showcase/neblina_avenida.jpg) |
 
-| Bairro Residencial | Área do Estado |
+| Noite com Lanterna | Chuva à Noite no Shopping |
 | :---: | :---: |
-| ![Bairro Residencial](docs/capturas/cidade-elementos/depois_casas.jpg) | ![Área do Estado](docs/capturas/cidade-elementos/depois_estado.jpg) |
+| ![Noite com Lanterna](docs/capturas/showcase/noite_lanterna_zumbi.jpg) | ![Chuva à Noite](docs/capturas/showcase/noite_chuva_shopping.jpg) |
+
+| Posto de Controle na Neblina | Mapa da Cidade (In-Game) |
+| :---: | :---: |
+| ![Posto de Controle](docs/capturas/showcase/neblina_posto_controle.jpg) | ![Mapa da Cidade](docs/capturas/showcase/mapa_cidade_atual.jpg) |
 
 | Arsenal de Armas de Fogo (Modo God / F1) |
 | :---: |
@@ -81,15 +85,19 @@ Download the build, finish the quests, unleash chaos in **God Mode (`F1`)**, and
 
 ---
 
-### 📸 City Screenshots
+### 📸 In-Game Screenshots (4K)
 
-| Main Avenue | Commercial District |
+| Day at the Square | Morning Fog Downtown |
 | :---: | :---: |
-| ![Main Avenue](docs/capturas/cidade-elementos/depois_avenida.jpg) | ![Commercial District](docs/capturas/cidade-elementos/depois_comercio.jpg) |
+| ![Day at the Square](docs/capturas/showcase/dia_praca.jpg) | ![Morning Fog Downtown](docs/capturas/showcase/neblina_avenida.jpg) |
 
-| Residential Neighborhood | Civic District |
+| Night & Flashlight | Rainy Night at the Mall |
 | :---: | :---: |
-| ![Residential Neighborhood](docs/capturas/cidade-elementos/depois_casas.jpg) | ![Civic District](docs/capturas/cidade-elementos/depois_estado.jpg) |
+| ![Night & Flashlight](docs/capturas/showcase/noite_lanterna_zumbi.jpg) | ![Rainy Night](docs/capturas/showcase/noite_chuva_shopping.jpg) |
+
+| Military Checkpoint in the Fog | City Map (In-Game) |
+| :---: | :---: |
+| ![Military Checkpoint](docs/capturas/showcase/neblina_posto_controle.jpg) | ![City Map](docs/capturas/showcase/mapa_cidade_atual.jpg) |
 
 | Firearm Arsenal (God Mode / F1) |
 | :---: |
