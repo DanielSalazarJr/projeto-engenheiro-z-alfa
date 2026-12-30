@@ -38,9 +38,13 @@ Baixe, jogue até onde conseguir, teste o **God Mode (`F1`)** depois das quests 
 | :---: | :---: |
 | ![Posto de Controle](docs/capturas/showcase/neblina_posto_controle.jpg) | ![Mapa da Cidade](docs/capturas/showcase/mapa_cidade_atual.jpg) |
 
-| Arsenal de Armas de Fogo (Modo God / F1) |
-| :---: |
-| ![Armas de Fogo](docs/capturas/armas_fogo/vitrine_10_armas.jpg) |
+| Carro na Estrada / Bloqueio Militar | Caminhão em Frente à Mansão |
+| :---: | :---: |
+| ![Carro no Bloqueio](docs/capturas/showcase/carro_bloqueio.jpg) | ![Caminhão na Mansão](docs/capturas/showcase/caminhao_mansao.jpg) |
+
+| Construção e Automação da Base | Arsenal de Armas de Fogo (Modo God / F1) |
+| :---: | :---: |
+| ![Construção da Base](docs/capturas/showcase/construcao_base.jpg) | ![Armas de Fogo](docs/capturas/armas_fogo/vitrine_10_armas.jpg) |
 
 ---
 
@@ -99,9 +103,13 @@ Download the build, finish the quests, unleash chaos in **God Mode (`F1`)**, and
 | :---: | :---: |
 | ![Military Checkpoint](docs/capturas/showcase/neblina_posto_controle.jpg) | ![City Map](docs/capturas/showcase/mapa_cidade_atual.jpg) |
 
-| Firearm Arsenal (God Mode / F1) |
-| :---: |
-| ![Firearms Showcase](docs/capturas/armas_fogo/vitrine_10_armas.jpg) |
+| Highway Roadblock & Sports Car | Cargo Truck by the Mansion Gates |
+| :---: | :---: |
+| ![Sports Car](docs/capturas/showcase/carro_bloqueio.jpg) | ![Cargo Truck](docs/capturas/showcase/caminhao_mansao.jpg) |
+
+| Base Building & Automation | Firearm Arsenal (God Mode / F1) |
+| :---: | :---: |
+| ![Base Building](docs/capturas/showcase/construcao_base.jpg) | ![Firearms Showcase](docs/capturas/armas_fogo/vitrine_10_armas.jpg) |
 
 ---
 
