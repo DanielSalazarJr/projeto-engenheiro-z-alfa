@@ -1,4 +1,4 @@
-# Projeto Engenheiro Z / Project Engineer Z — Build 0.1
+﻿# Projeto Engenheiro Z / Project Engineer Z — Alpha
 
 **[Português](#-português) | [English](#-english) | [🎮 Download (itch.io)](https://hexawiz.itch.io/projeto-engz) | [💬 Discord Oficial](https://discord.gg/sD3gxKYS8)**
 
