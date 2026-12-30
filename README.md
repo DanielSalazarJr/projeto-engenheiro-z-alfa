@@ -1,6 +1,6 @@
 # Projeto Engenheiro Z / Project Engineer Z — Build 0.1
 
-**[Português](#-português) | [English](#-english)**
+**[Português](#-português) | [English](#-english) | [🎮 Download (itch.io)](https://hexawiz.itch.io/projeto-engz) | [💬 Discord Oficial](https://discord.gg/sD3gxKYS8)**
 
 ---
 
@@ -13,6 +13,9 @@
 **Projeto Engenheiro Z** é um jogo de sobrevivência, engenharia e exploração em mundo aberto pós-apocalíptico desenvolvido por **Hexawiz**. Você acorda na estrada após um acidente, encontra uma cidade mergulhada no escuro e precisa reconstruir, automatizar sua base, enfrentar hordas de zumbis e seguir as pistas de um apagão que não foi acidente.
 
 ### 🎮 Jogue, teste e mande seu feedback!
+- **Download oficial (itch.io):** https://hexawiz.itch.io/projeto-engz
+- **Discord oficial (feedback, bugs, roadmap e novidades):** https://discord.gg/sD3gxKYS8
+
 Esta é a **Build 0.1** em desenvolvimento ativo. **Seu feedback faz toda a diferença!**
 Baixe, jogue até onde conseguir, teste o **God Mode (`F1`)** depois das quests e me diga:
 - O que você mais gostou?
@@ -78,6 +81,9 @@ Baixe, jogue até onde conseguir, teste o **God Mode (`F1`)** depois das quests 
 **Project Engineer Z** is an open-world post-apocalyptic survival, engineering, and exploration game developed by **Hexawiz**. After a crash on the highway, you find a city plunged into darkness and must build and automate your base, survive zombie hordes, and follow the trail behind a blackout that was no accident.
 
 ### 🎮 Play, Test & Send Feedback!
+- **Official Download (itch.io):** https://hexawiz.itch.io/projeto-engz
+- **Official Discord (feedback, bugs, roadmap & updates):** https://discord.gg/sD3gxKYS8
+
 This is **Build 0.1** in active development — and **your feedback shapes what comes next!**
 Download the build, finish the quests, unleash chaos in **God Mode (`F1`)**, and let me know:
 - What did you enjoy the most?
