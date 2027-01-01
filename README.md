@@ -1,6 +1,6 @@
 ﻿# Projeto Engenheiro Z / Project Engineer Z — Alpha
 
-**[Português](#-português) | [English](#-english) | [🎮 Download (Releases)](https://github.com/DanielSalazarJr/projeto-engenheiro-z-alfa/releases) | [💬 Discord Oficial](https://discord.gg/sD3gxKYS8)**
+**[Português](#-português) | [English](#-english) | [🎮 Download (Releases)](https://github.com/DanielSalazarJr/projeto-engenheiro-z-alfa/releases) | [👥 Guia Co-op](COOP.md) | [💬 Discord Oficial](https://discord.gg/sD3gxKYS8)**
 
 ---
 
@@ -19,6 +19,7 @@
 4. Na **primeira vez**, ele verifica automaticamente e baixa o jogo base (com verificação `SHA-256` e retry automático se o Wi-Fi oscilar).
 5. Nos **próximos patches**, ele baixa **apenas os arquivos pequenos de atualização** (poucos MB, em segundos) — depois é só clicar em **Jogar**.
 
+- **Jogando com amigos (Co-op de testes):** [veja o tutorial passo a passo (COOP.md)](COOP.md)
 - **Discord oficial (feedback, bugs, roadmap e novidades):** https://discord.gg/sD3gxKYS8
 
 Esta é a **Build 0.1** em desenvolvimento ativo. **Seu feedback faz toda a diferença!**
@@ -92,6 +93,7 @@ Baixe, jogue até onde conseguir, teste o **God Mode (`F1`)** depois das quests 
 4. On **first launch**, it automatically checks and downloads the base game (with `SHA-256` verification and automatic retry on Wi-Fi hiccups).
 5. On **future patches**, it downloads **only the small update files** (a few MB, in seconds) — then just click **Jogar (Play)**.
 
+- **Playing with friends (Co-op test build):** [see the step-by-step guide (COOP.md)](COOP.md)
 - **Official Discord (feedback, bugs, roadmap & updates):** https://discord.gg/sD3gxKYS8
 
 This is **Build 0.1** in active development — and **your feedback shapes what comes next!**
